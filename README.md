@@ -32,6 +32,6 @@ Die Seite lädt die CSV-Datei `realistic_student_adjusted_savings.csv`; eine Exc
 - `js/state.js`: Such-, Kategorie- und Sortierzustand
 - `js/render.js`: Kennzahlen, Kategorien, Events und Tabelle
 - `js/charts.js`: animierter Canvas-Kontostandsverlauf mit Event-Markern
-- `style.css`: responsive Game-UI, Themes und Animationen
+- `style.css`: responsive Game-UI, Themes und Animationen ...
 
 Alle Transaktionen und Kontostände sind KI-generiert und frei erfunden. Sie stellen keine echten Finanzdaten und keinen echten Kontoauszug dar.
